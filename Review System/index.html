@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- BUSINESS HEADER -->
+  <div class="business-header">
+    <img id="logo" class="logo">
+    <h2 id="businessName" class="business-name"></h2>
+    <p id="businessDesc" class="business-desc"></p>
+
+    <div class="view-more" onclick="toggleMore()">
+      Connect with us ↓
+    </div>
+
+    <div id="moreSection" class="more-links hidden">
+      <a id="googleProfile" target="_blank">📍 Google Profile</a>
+      <a id="whatsapp" target="_blank">💬 WhatsApp</a>
+      <a id="instagram" target="_blank">📸 Instagram</a>
+      <a id="facebook" target="_blank">📘 Facebook</a>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div id="main" class="card">
+    <h1>How was your experience?</h1>
+    <p>Your feedback helps us improve</p>
+
+    <div class="btn green" onclick="handleRating(5)">⭐⭐⭐⭐⭐ Excellent 😍</div>
+    <div class="btn yellow" onclick="handleRating(4)">⭐⭐⭐⭐ Good 🙂</div>
+    <div class="btn blue" onclick="handleRating(3)">⭐⭐⭐ Okay 😐</div>
+    <div class="btn orange" onclick="handleRating(2)">⭐⭐ Not Good 😕</div>
+    <div class="btn red" onclick="handleRating(1)">⭐ Bad 😡</div>
+
+    <p class="small-text">Takes less than 10 seconds</p>
+  </div>
+
+  <!-- POSITIVE -->
+  <div id="positive" class="card hidden">
+    <h1>Thank you 🙌</h1>
+    <p>Would you mind leaving us a Google review?</p>
+
+    <div class="primary-btn" onclick="goToGoogle()">Leave a Google Review</div>
+  </div>
+
+  <!-- NEGATIVE -->
+  <div id="negative" class="card hidden">
+    <h1>We’re sorry 😔</h1>
+    <p>Please tell us what went wrong</p>
+
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="tel" id="phone" placeholder="Phone">
+    <textarea id="feedback" placeholder="Your feedback..."></textarea>
+
+    <div class="danger-btn" onclick="submitFeedback()">Send Feedback</div>
+  </div>
+
+  <!-- THANK YOU -->
+  <div id="thankyou" class="card hidden">
+    <h1>Thank you 🙏</h1>
+    <p>We will improve your experience</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
